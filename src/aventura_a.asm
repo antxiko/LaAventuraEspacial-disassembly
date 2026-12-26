@@ -1988,18 +1988,18 @@ DATA_pesos:
 
 ; ===== LAS DIECISEIS CLASES DE CADA OBJETO, que pone el autor y mira HASAT (solo en la version 2) =====
 DATA_clases_de_objetos:
-; 0: la 10, la 11
-; 1: la 10, la 11
-; 2: la 8, la 12
-; 4: la 8, la 9
-; 5: la 9
-; 9: la 10
-; 10: la 10, la 11
-; 11: la 9
-; 14: la 11
-; 15: la 9
-; 17: la 9, la 11
-; 18: la 9
+; 0: la 2, la 3
+; 1: la 2, la 3
+; 2: la 0, la 4
+; 4: la 0, la 1
+; 5: la 1
+; 9: la 2
+; 10: la 2, la 3
+; 11: la 1
+; 14: la 3
+; 15: la 1
+; 17: la 1, la 3
+; 18: la 1
 	defb 00ch,000h	; 3884
 	defb 00ch,000h	; 3886
 	defb 011h,000h	; 3888
