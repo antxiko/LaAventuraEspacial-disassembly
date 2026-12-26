@@ -1,0 +1,14 @@
+B 0x9000 ===== HAY RAM EN LA DIRECCION 0? =====
+B 0x9000 El tercer fichero. Pone toda la RAM como la ha dejado apuntada el primero, escribe un byte en la direccion 0 y lo lee. Deja un 11 en 0xE042 si esta
+B 0x9000 ahi, y un 10 si no. Con un 10, el fichero siguiente le quita al interprete el IM 2, y con el las interrupciones propias y el sonido.
+L 0x9000 prueba_ram
+9001 las subranuras, como estaban al encender el cargador
+9007 toda la RAM
+900c un byte cualquiera
+9011 ha quedado?
+9018 no: un 10
+901d las ranuras del BASIC
+L 0x9024 si_hay
+9024 si: un 11
+9029 las ranuras del BASIC
+D 0x9030 0x9031 sobra Un byte de mas

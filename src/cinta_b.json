@@ -1,0 +1,142 @@
+{
+ "version": [
+  1,
+  21
+ ],
+ "blocks": [
+  {
+   "id": 53,
+   "head": "5453582e5249505045522020202020200f0000006d616b655453582076302e382e3162",
+   "info": "META TSX.RIPPER = makeTSX v0.8.1b"
+  },
+  {
+   "id": 53,
+   "head": "5453582e4c4f414420202020202020200900000052554e224341533a22",
+   "info": "META TSX.LOAD = RUN\"CAS:\""
+  },
+  {
+   "id": 53,
+   "head": "544f5345432e4e414d45202020202020570000004176656e7475726120457370616369616c2c204c6120283139393029284176656e7475726173204144202d2044696e616d6963292845532928536964652042295b215d5b52554e274341532d275d5b76302e382e31625d",
+   "info": "META TOSEC.NAME = Aventura Espacial, La (1990)(Aventuras AD - Dinamic)(ES)(Side B)[!][RUN'CAS-'][v0.8.1b]"
+  },
+  {
+   "id": 50,
+   "head": "510009001e4176656e7475726120457370616369616c2c204c61202873696465204229010744696e616d6963020c4176656e747572617320414403043139393004026573050467616d6506012d07012d08012d",
+   "info": "ARCHIVE 0x00=Aventura Espacial, La (side B) | 0x01=Dinamic | 0x02=Aventuras AD | 0x03=1990 | 0x04=es | 0x05=game | 0x06=- | 0x07=- | 0x08=-"
+  },
+  {
+   "id": 75,
+   "head": "a104ae02fe775d05ae022454",
+   "info": "KCS  pause=1185ms pilot=30718x686T bit0=1373T bit1=686T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "pone": "eaeaeaeaeaeaeaeaeaea737061636532"
+  },
+  {
+   "id": 75,
+   "head": "1116af02fd1d5f05af022454",
+   "info": "KCS  pause=5649ms pilot=7677x687T bit0=1375T bit1=687T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "que": "cargador"
+  },
+  {
+   "id": 75,
+   "head": "5a04af02fd775e05af022454",
+   "info": "KCS  pause=1114ms pilot=30717x687T bit0=1374T bit1=687T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "pone": "d0d0d0d0d0d0d0d0d0d0736c6f747320"
+  },
+  {
+   "id": 75,
+   "head": "3a0baf02fd1d5f05af022454",
+   "info": "KCS  pause=2874ms pilot=7677x687T bit0=1375T bit1=687T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "que": "fichero",
+   "direcciones": [
+    36864,
+    37024,
+    36864
+   ]
+  },
+  {
+   "id": 75,
+   "head": "5904af02fd775e05af022454",
+   "info": "KCS  pause=1113ms pilot=30717x687T bit0=1374T bit1=687T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "pone": "d0d0d0d0d0d0d0d0d0d073637265656e"
+  },
+  {
+   "id": 75,
+   "head": "5c08af02fd1d5f05af022454",
+   "info": "KCS  pause=2140ms pilot=7677x687T bit0=1375T bit1=687T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "que": "fichero",
+   "direcciones": [
+    34816,
+    41985,
+    34816
+   ]
+  },
+  {
+   "id": 75,
+   "head": "5a04af02fd775e05af022454",
+   "info": "KCS  pause=1114ms pilot=30717x687T bit0=1374T bit1=687T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "pone": "d0d0d0d0d0d0d0d0d0d0736c6f747331"
+  },
+  {
+   "id": 75,
+   "head": "2311af02fd1d5f05af022454",
+   "info": "KCS  pause=4387ms pilot=7677x687T bit0=1375T bit1=687T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "que": "fichero",
+   "direcciones": [
+    36864,
+    36912,
+    36864
+   ]
+  },
+  {
+   "id": 75,
+   "head": "5904af02fd775e05af022454",
+   "info": "KCS  pause=1113ms pilot=30717x687T bit0=1374T bit1=687T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "pone": "d0d0d0d0d0d0d0d0d0d0706172743231"
+  },
+  {
+   "id": 75,
+   "head": "e60baf02fd1d5e05af022454",
+   "info": "KCS  pause=3046ms pilot=7677x687T bit0=1374T bit1=687T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "que": "fichero",
+   "direcciones": [
+    34000,
+    56259,
+    56228
+   ]
+  },
+  {
+   "id": 75,
+   "head": "5904af02fd775e05af022454",
+   "info": "KCS  pause=1113ms pilot=30717x687T bit0=1374T bit1=687T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "pone": "d0d0d0d0d0d0d0d0d0d06d7378322020"
+  },
+  {
+   "id": 75,
+   "head": "460daf02fd1d5e05af022454",
+   "info": "KCS  pause=3398ms pilot=7677x687T bit0=1374T bit1=687T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "que": "fichero",
+   "direcciones": [
+    34000,
+    42594,
+    42552
+   ]
+  },
+  {
+   "id": 75,
+   "head": "5804af02fd775f05af022454",
+   "info": "KCS  pause=1112ms pilot=30717x687T bit0=1375T bit1=687T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "pone": "d0d0d0d0d0d0d0d0d0d0706172743232"
+  },
+  {
+   "id": 75,
+   "head": "0000af02fd1d5e05af022454",
+   "info": "KCS  pause=0ms pilot=7677x687T bit0=1374T bit1=687T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "que": "fichero",
+   "direcciones": [
+    34000,
+    47304,
+    47232
+   ]
+  }
+ ]
+}

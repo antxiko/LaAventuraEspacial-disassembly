@@ -1,0 +1,4 @@
+# Generado por tools/anota.py a partir de src/*.mano. No se edita.
+B 0x3f51 Dos rutinas de cinco bytes, detras de la tabla de donde empieza cada objeto. Las llama la orden CALL en el proceso 29, el de la nieve de la pantallita.
+L 0x3f51 suena Pone un nop en 0x013D: la rutina de sonido vuelve a funcionar
+L 0x3f56 calla Pone un ret (0xC9): se queda callada, y el juego escribe en el PSG por su cuenta con SFX

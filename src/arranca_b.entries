@@ -1,0 +1,2 @@
+0xB880  # el arranque del fichero
+0xB8A5  # se copia a 0xF41F y se ejecuta alli

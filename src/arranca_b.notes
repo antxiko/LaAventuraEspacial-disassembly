@@ -1,0 +1,26 @@
+# Generado por tools/anota.py a partir de src/*.mano. No se edita.
+B 0xb880 El final del ultimo fichero: BLOAD lo arranca, lleva los dibujos a su sitio y salta a un trozo suyo copiado en 0xF41F, fuera de lo que se va a pisar.
+D 0xb87f 0xb880 sobra_antes Un byte que no se copia
+L 0xb880 arranca_b
+L 0xb8a5 lo_ultimo Se ejecuta en 0xF41F: el interprete, a 0xB000
+D 0xb8c8 0xb8c9 sobra Un byte de mas
+C 0xb881 las ranuras con toda la RAM (0xE03F)
+C 0xb886 y las subranuras (0xE03E)
+C 0xb88c donde ha cargado
+C 0xb88f los dibujos acaban justo en 0xAFFF
+C 0xb892 cuanto
+C 0xb897 lo que queda por hacer
+C 0xb89a a la zona de trabajo del BASIC, que ya no hace falta
+C 0xb89d treinta y cinco bytes
+C 0xb8a5 donde lo dejo aparta_b
+C 0xb8ab cuanto
+C 0xb8b0 la configuracion de toda la RAM
+C 0xb8b3 para el interprete
+C 0xb8b6 la del BASIC
+C 0xb8b9 tambien
+C 0xb8bc la pila
+C 0xb8bf hl a cero, y tres nop
+C 0xb8c5 y a empezar
+C 0xb895 copia 11095 bytes
+C 0xb8a0 copia 35 bytes
+C 0xb8ae copia 8551 bytes

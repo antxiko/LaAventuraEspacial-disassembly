@@ -1,0 +1,10 @@
+B 0xdba4 El final del fichero: BLOAD lo arranca, y lleva a su sitio lo que se acaba de cargar.
+D 0xdba3 0xdba4 sobra_antes Un byte que no se copia
+L 0xdba4 sube_datos_b La base de datos, a 0x0100
+dba5 las ranuras con toda la RAM (0xE03F)
+dbaa y las subranuras (0xE03E)
+dbb0 donde ha cargado
+dbb3 donde va
+dbb6 cuanto: llega justo al final que dice la cabecera (0x57D3)
+dbbb las ranuras del BASIC (0xE040)
+D 0xdbc2 0xdbc4 sobra Lo que sobra

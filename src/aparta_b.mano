@@ -1,0 +1,16 @@
+B 0xa638 El final del fichero: BLOAD lo arranca. El interprete se ejecuta en 0xB000, pero alli va a cargar el fichero siguiente, asi que de momento se guarda
+B 0xa638 detras de la base de datos.
+D 0xa637 0xa638 sobra_antes Un byte que no se copia
+L 0xa638 aparta_b El interprete, a 0x57D4
+a639 las ranuras con toda la RAM (0xE03F)
+a63e y las subranuras (0xE03E)
+a644 lo que ha dicho prueba_ram
+a647 hay RAM en la direccion 0?
+a64b no: dos nop
+a64e en vez del IM 2 del interprete (0xD025), que aqui esta en 0xA4F5
+L 0xa651 lo_copia
+a651 donde ha cargado
+a654 donde se guarda
+a657 cuanto
+a65c las ranuras del BASIC (0xE040)
+D 0xa662 0xa663 sobra Un byte de mas

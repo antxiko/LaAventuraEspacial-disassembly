@@ -1,0 +1,2 @@
+0x013C  # la interrupcion llama aqui (0xCFB2, por 0xB010)
+0x027B  # EXTERN llama aqui (por 0xB00A)

@@ -1,0 +1,18 @@
+# Generado por tools/anota.py a partir de src/*.mano. No se edita.
+B 0xa638 El final del fichero: BLOAD lo arranca. El interprete se ejecuta en 0xB000, pero alli va a cargar el fichero siguiente, asi que de momento se guarda
+B 0xa638 detras de la base de datos.
+D 0xa637 0xa638 sobra_antes Un byte que no se copia
+L 0xa638 aparta_a El interprete, a 0x51E0
+L 0xa651 lo_copia
+D 0xa662 0xa663 sobra Un byte de mas
+C 0xa639 las ranuras con toda la RAM (0xE03F)
+C 0xa63e y las subranuras (0xE03E)
+C 0xa644 lo que ha dicho prueba_ram
+C 0xa647 hay RAM en la direccion 0?
+C 0xa64b no: dos nop
+C 0xa64e en vez del IM 2 del interprete (0xD025), que aqui esta en 0xA4F5
+C 0xa651 donde ha cargado
+C 0xa654 donde se guarda
+C 0xa657 cuanto
+C 0xa65c las ranuras del BASIC (0xE040)
+C 0xa65a copia 8551 bytes

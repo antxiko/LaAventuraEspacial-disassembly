@@ -1,0 +1,2 @@
+10 SCREEN2:COLOR 15,0,0:CLEAR 10,&H84D0:POKE&HE041,PEEK(&HFFFF) XOR 255:BLOAD"cas:slots.bin",R:BLOAD"cas:screen.scr",R:BLOAD"cas:slots1",R:POKE &HFFFF,PEEK(&HE03E):BLOAD"cas:part11",R:BLOAD"cas:msx1",R:BLOAD"cas:part12",R
+

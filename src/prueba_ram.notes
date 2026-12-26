@@ -1,0 +1,15 @@
+# Generado por tools/anota.py a partir de src/*.mano. No se edita.
+B 0x9000 ===== HAY RAM EN LA DIRECCION 0? =====
+B 0x9000 El tercer fichero. Pone toda la RAM como la ha dejado apuntada el primero, escribe un byte en la direccion 0 y lo lee. Deja un 11 en 0xE042 si esta
+B 0x9000 ahi, y un 10 si no. Con un 10, el fichero siguiente le quita al interprete el IM 2, y con el las interrupciones propias y el sonido.
+L 0x9000 prueba_ram
+L 0x9024 si_hay
+D 0x9030 0x9031 sobra Un byte de mas
+C 0x9001 las subranuras, como estaban al encender el cargador
+C 0x9007 toda la RAM
+C 0x900c un byte cualquiera
+C 0x9011 ha quedado?
+C 0x9018 no: un 10
+C 0x901d las ranuras del BASIC
+C 0x9024 si: un 11
+C 0x9029 las ranuras del BASIC

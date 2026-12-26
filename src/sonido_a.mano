@@ -1,0 +1,116 @@
+B 0x0122 ===== TRES PROGRAMAS DE FUERA: EXTERN, SFX Y LA INTERRUPCION =====
+B 0x0122 Al arrancar, el interprete (0xCFF3) copia estas tres direcciones a su tabla de saltos. Un cero deja lo que hubiera: por eso SFX es la del interprete.
+D 0x0122 0x012a direcciones La de EXTERN, la de SFX (ninguna), la de la interrupcion y la tabla de sonidos
+F 0x0122 w4
+D 0x012a 0x013c sin_uso Ceros
+F 0x012a 18
+B 0x013c ===== EL SONIDO, CINCUENTA VECES POR SEGUNDO =====
+B 0x013c Cada vez hace de nuevo los catorce registros del PSG con los sonidos que haya sonando, hasta ocho, y los escribe. Un canal es para los ruidos y otro para las
+B 0x013c notas; si coinciden dos sonidos, manda el de mas volumen.
+L 0x013c interrupcion_de_sonido
+013c acarreo: para quien llama
+L 0x013d interruptor Un nop. Con un ret (0xC9), que pone la segunda parte con CALL (0x3F56), se queda callado
+0142 los registros
+014b a cero
+014f tonos si, ruidos no
+0151 el mezclador (R7)
+0157 del ultimo registro
+015a catorce
+L 0x015c escribe_registros
+015f el registro del PSG
+0161 su valor
+0163 al PSG
+L 0x016e avanza_sonidos Un paso de cada uno de los ocho
+016e los que suenan
+0172 ocho sitios
+L 0x0174 avanza_otro
+0178 dos bytes cada uno
+L 0x0180 un_paso Pone en los registros el paso que toca del sonido de (ix)
+0180 cual suena
+0183 0xFF: ninguno
+0185 por que paso va
+0188 la tabla de sonidos
+018b donde empieza el sonido
+018e cuantos pasos tiene
+0191 dos bytes por paso
+0193 detras del primer byte
+0195 el bit 7 no cuenta
+0197 el paso siguiente
+0198 era el ultimo?
+019b si: el sitio queda libre
+L 0x019f lo_pone
+01a2 los dos bytes del paso
+01a5 el bit 7 del primer byte del sonido dice de que clase es
+01a7 el paso, en DE
+01a8 el volumen del canal C
+01ab bit 7 a cero: es un ruido
+01ae el volumen, en los cuatro bits altos
+01b4 suena ya otro mas fuerte
+01b5 si: se deja
+01b7 los doce bits de abajo son la frecuencia del canal C
+L 0x01bc es_un_ruido
+01bd el volumen, en los cuatro bits de abajo
+01bf el del canal B
+01c0 suena ya otro mas fuerte
+01c3 el segundo byte
+01c4 el tono del ruido (R6)
+01c7 y ademas hace una nota
+01d2 el numero de la nota
+01d4 la tabla de frecuencias
+L 0x01d7 lo_apunta
+01d7 la frecuencia del canal B (R2 y R3)
+01db la 127 quiere decir sin nota
+01dd el mezclador: ruido en B, sin tono
+01e1 ruido y tono en B
+L 0x01e3 pon_mezclador
+01e3 en R7
+L 0x01e7 frecuencia_de_la_nota La nota A. La tabla empieza en 0x0207 con la 24, y por eso la cuenta sale de 0x01D7
+L 0x01ea palabra_A La palabra numero A de la tabla HL
+L 0x01ed lee_palabra
+L 0x01f2 suma_dos_veces Suma a HL dos veces A
+01f3 y con acarreo, a la parte alta
+D 0x01f9 0x0207 registros Los catorce registros que se van a escribir en el PSG
+F 0x01f9 14
+D 0x0207 0x0267 frecuencias Las notas, de la 24 a la 71: cuatro octavas
+F 0x0207 w12
+D 0x0267 0x0269 sonido_nuevo El sonido que se ha pedido y un cero: su paso
+F 0x0267 2
+D 0x0269 0x027b sonando Los ocho que pueden sonar a la vez: cual (0xFF, ninguno) y por que paso va. Los dos ultimos bytes son el tope
+F 0x0269 16,2
+B 0x027b ===== EXTERN: EMPIEZA UN SONIDO =====
+L 0x027b empieza_sonido El sonido A
+027c detras de esos dos bytes va la lista
+027f el tope: lo que haya detras de los ocho se pierde
+0284 la lista
+0287 a mover, por lo menos, dos
+L 0x028a busca_hueco
+028b vacio?
+028e el siguiente
+0290 y dos mas que mover
+L 0x0295 lo_mete_delante
+0297 un hueco de dos bytes delante
+0299 corre los que hay y mete el nuevo
+B 0x029d ===== LOS SONIDOS =====
+B 0x029d El primer byte es el numero de pasos y, en el bit 7, la clase. Con el bit a uno, cada paso es una palabra: volumen en los cuatro bits altos y frecuencia
+B 0x029d en los otros doce. A cero, dos bytes: el tono del ruido y la nota en el primero y en la mitad alta del segundo, y el volumen en la baja.
+B 0x029d ESTAN MAL PASADOS: cada uno ocupa justo el doble de lo que dice su primer byte, y uno de cada dos bytes sobra. Lleva la cifra baja del de antes y la
+B 0x029d alta del siguiente, como si alguien hubiera leido una ristra de cifras hexadecimales avanzando de una en una y no de dos en dos. Quitando los que sobran
+B 0x029d salen notas que suben o bajan y se apagan; el programa no los quita, y lo que suena es otra cosa.
+D 0x029d 0x02dd sonido_0 El sonido 0, disparo recibido: 16 pasos de ruido. Suenan los 33 primeros bytes de 64
+F 0x029d 16
+D 0x02dd 0x0363 sonido_1 El sonido 1, explosion: 33 pasos de ruido. Suenan los 67 primeros bytes de 134
+F 0x02dd 16
+D 0x0363 0x038d sonido_2 El sonido 2, disparo de la nave: 10 pasos de nota. Suenan los 21 primeros bytes de 42
+F 0x0363 16
+D 0x038d 0x041f sonido_3 El sonido 3, salto hiperespacial: 36 pasos de nota. Suenan los 73 primeros bytes de 146
+F 0x038d 16
+D 0x041f 0x0439 sonido_4 El sonido 4, tecla: 6 pasos de nota. Suenan los 13 primeros bytes de 26
+F 0x041f 16
+D 0x0439 0x0453 sonido_5 El sonido 5, letrero de estado: 6 pasos de nota. Suenan los 13 primeros bytes de 26
+F 0x0439 16
+D 0x0453 0x047d sonido_6 El sonido 6, error de coordenadas: 10 pasos de nota. Suenan los 21 primeros bytes de 42
+F 0x0453 16
+D 0x047d 0x04a7 sonido_7 El sonido 7, cifra o final de coordenadas: 10 pasos de nota. Suenan los 21 primeros bytes de 42
+F 0x047d 16
+D 0x04a7 0x04b9 tabla_de_sonidos Donde empieza cada uno; la primera palabra no se usa, porque la cuenta empieza en uno
+F 0x04a7 w8

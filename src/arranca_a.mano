@@ -1,0 +1,22 @@
+B 0xb880 El final del ultimo fichero: BLOAD lo arranca, lleva los dibujos a su sitio y salta a un trozo suyo copiado en 0xF41F, fuera de lo que se va a pisar.
+D 0xb87f 0xb880 sobra_antes Un byte que no se copia
+L 0xb880 arranca_a
+b881 las ranuras con toda la RAM (0xE03F)
+b886 y las subranuras (0xE03E)
+b88c donde ha cargado
+b88f los dibujos acaban justo en 0xAFFF
+b892 cuanto
+b897 lo que queda por hacer
+b89a a la zona de trabajo del BASIC, que ya no hace falta
+b89d treinta y cinco bytes
+L 0xb8a5 lo_ultimo Se ejecuta en 0xF41F: el interprete, a 0xB000
+b8a5 donde lo dejo aparta_a
+b8ab cuanto
+b8b0 la configuracion de toda la RAM
+b8b3 para el interprete
+b8b6 la del BASIC
+b8b9 tambien
+b8bc la pila
+b8bf hl a cero, y tres nop
+b8c5 y a empezar
+D 0xb8c8 0xb8c9 sobra Un byte de mas
